@@ -1,0 +1,1135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7efe2">
+  <title>Happy Birthday Mahalaxmi — Celebrating Tejaswini at 23</title>
+  <style>
+    /* Core Design Tokens: Warm Cream, Wine, and Antique Gold Palette */
+    :root {
+      --cream: #f7efe2;
+      --paper: #fffaf2;
+      --wine: #702b2d;
+      --wine-dark: #542023;
+      --ink: #3c3029;
+      --gold: #bd9657;
+      --gold-soft: #d8c39d;
+      --muted: #79695d;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: Georgia, 'Times New Roman', serif;
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    .wrap {
+      width: min(100% - 34px, 900px);
+      margin: auto;
+    }
+
+    .eyebrow {
+      font: 600 11px/1.4 Arial, sans-serif;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    /* Floating Music Button */
+    .music {
+      position: fixed;
+      right: 16px;
+      top: 14px;
+      z-index: 50;
+      background: rgba(255, 250, 240, 0.94);
+      border: 1px solid #d8c6aa;
+      color: var(--wine);
+      border-radius: 99px;
+      padding: 10px 16px;
+      font: 600 12px Arial, sans-serif;
+      cursor: pointer;
+      box-shadow: 0 6px 20px rgba(74, 45, 23, 0.12);
+      transition: transform 0.2s ease, background 0.2s ease;
+      backdrop-filter: blur(6px);
+    }
+
+    .music:hover {
+      transform: translateY(-1px);
+      background: #fffdf9;
+    }
+
+    /* Hero Section with Sacred Watermark Contour */
+    .hero {
+      min-height: 96svh;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 80px 20px 65px;
+      position: relative;
+      overflow: hidden;
+      background: radial-gradient(ellipse at 50% 42%, #fffaf0 0%, #f7efe2 58%, #eadcc8 100%);
+    }
+
+    .hero:before,
+    .hero:after {
+      content: "";
+      position: absolute;
+      width: 280px;
+      height: 280px;
+      border: 1px solid rgba(197, 166, 111, 0.32);
+      border-radius: 50%;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+    }
+
+    .hero:after {
+      width: 370px;
+      height: 370px;
+    }
+
+    /* Ethereal Kolhapur Mahalaxmi Watermark Line-Art Container */
+    .mahalaxmi-watermark {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .mahalaxmi-watermark svg {
+      width: min(88vw, 460px);
+      height: auto;
+      max-height: 82vh;
+      opacity: 0.10;
+      filter: drop-shadow(0 0 12px rgba(189, 150, 87, 0.25));
+    }
+
+    /* Floating Twinkling Emojis */
+    .celestial-floats {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .float-emoji {
+      position: absolute;
+      font-size: clamp(16px, 2.5vw, 22px);
+      opacity: 0.72;
+      animation: twinkleFloat 5.5s ease-in-out infinite;
+      user-select: none;
+    }
+
+    .float-emoji:nth-child(1) { top: 14%; left: 12%; animation-delay: 0s; }
+    .float-emoji:nth-child(2) { top: 18%; right: 14%; animation-delay: 1.2s; }
+    .float-emoji:nth-child(3) { bottom: 20%; left: 15%; animation-delay: 2.4s; }
+    .float-emoji:nth-child(4) { bottom: 16%; right: 12%; animation-delay: 3.1s; }
+    .float-emoji:nth-child(5) { top: 44%; left: 7%; animation-delay: 1.8s; }
+    .float-emoji:nth-child(6) { top: 40%; right: 8%; animation-delay: 0.7s; }
+
+    @keyframes twinkleFloat {
+      0%, 100% { transform: translateY(0) scale(0.95); opacity: 0.55; }
+      50% { transform: translateY(-9px) scale(1.1); opacity: 0.92; }
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      max-width: 760px;
+    }
+
+    .age-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 16px;
+      border-radius: 99px;
+      background: rgba(255, 250, 242, 0.85);
+      border: 1px solid #dfc9a6;
+      color: var(--wine);
+      font: 600 12px Arial, sans-serif;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+      box-shadow: 0 4px 16px rgba(112, 43, 45, 0.06);
+    }
+
+    .hero h1 {
+      font-size: clamp(36px, 8.2vw, 76px);
+      line-height: 1.04;
+      letter-spacing: 0.045em;
+      color: var(--wine);
+      font-weight: 500;
+      margin: 10px 0 14px;
+      text-shadow: 0 2px 18px rgba(255, 250, 240, 0.9);
+    }
+
+    .hero .sub {
+      font-size: clamp(17px, 2.8vw, 21px);
+      font-style: italic;
+      color: #655245;
+      margin: 16px auto 28px;
+      max-width: 540px;
+    }
+
+    .rule {
+      width: 74px;
+      height: 1px;
+      background: var(--gold);
+      margin: 22px auto;
+    }
+
+    .btn {
+      border: 1px solid var(--wine);
+      background: var(--wine);
+      color: #fff8ee;
+      padding: 13px 25px;
+      border-radius: 99px;
+      cursor: pointer;
+      letter-spacing: 0.04em;
+      transition: 0.25s ease;
+      box-shadow: 0 8px 24px rgba(112, 43, 45, 0.16);
+    }
+
+    .btn:hover {
+      background: var(--wine-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--gold);
+      background: #fffaf2;
+      color: var(--wine);
+      padding: 11px 20px;
+      border-radius: 99px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: 0.25s ease;
+    }
+
+    .btn-outline:hover {
+      background: #f5ead9;
+      transform: translateY(-1px);
+    }
+
+    /* Sections & Cards */
+    section {
+      padding: 76px 0;
+    }
+
+    .section-head {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(29px, 5.5vw, 44px);
+      font-weight: 500;
+      color: var(--wine);
+      margin: 8px 0;
+    }
+
+    .lead {
+      font-size: 18px;
+      max-width: 650px;
+      margin: 0 auto;
+      text-align: center;
+      color: #5b4a40;
+    }
+
+    .card {
+      background: var(--paper);
+      border: 1px solid #e8dac5;
+      border-radius: 20px;
+      padding: clamp(24px, 5vw, 44px);
+      box-shadow: 0 18px 50px rgba(86, 60, 32, 0.07);
+    }
+
+    .message {
+      font-size: clamp(17px, 2.8vw, 20.5px);
+      text-align: center;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .message p {
+      margin: 0 0 18px;
+    }
+
+    .message p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Interactive 23rd Birthday Candle Section */
+    .wish-stage {
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cake-scene {
+      margin: 24px auto 20px;
+      width: 240px;
+      height: 210px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+    }
+
+    /* Number 23 Golden Candle Topper */
+    .candle-assembly {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      z-index: 3;
+      margin-bottom: -4px;
+    }
+
+    .flame-wrapper {
+      position: relative;
+      width: 34px;
+      height: 46px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 2px;
+    }
+
+    .flame {
+      width: 18px;
+      height: 30px;
+      background: radial-gradient(ellipse at 50% 75%, #fffbe6 0%, #ffd54f 45%, #ff8f00 85%, rgba(255, 111, 0, 0) 100%);
+      border-radius: 50% 50% 45% 45% / 65% 65% 35% 35%;
+      box-shadow: 0 0 18px #ffb300, 0 0 36px rgba(255, 179, 0, 0.55);
+      transform-origin: 50% 90%;
+      animation: flicker 1.4s infinite alternate ease-in-out;
+      transition: opacity 0.35s ease, transform 0.35s ease;
+    }
+
+    .flame.extinguished {
+      opacity: 0;
+      transform: scale(0.2) translateY(8px);
+      animation: none;
+    }
+
+    @keyframes flicker {
+      0% { transform: scale(1) rotate(-2deg); }
+      35% { transform: scale(1.05, 0.96) rotate(2deg); }
+      70% { transform: scale(0.96, 1.06) rotate(-1.5deg); }
+      100% { transform: scale(1.03) rotate(1.5deg); }
+    }
+
+    /* Smoke Puff when Candle is Blown Out */
+    .smoke {
+      position: absolute;
+      bottom: 8px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: rgba(140, 128, 118, 0.55);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .smoke.puff {
+      animation: smokeRise 2.2s ease-out forwards;
+    }
+
+    .smoke.puff-2 {
+      animation: smokeRise 2.6s 0.2s ease-out forwards;
+    }
+
+    @keyframes smokeRise {
+      0% { opacity: 0.75; transform: translate(0, 0) scale(0.7); }
+      50% { opacity: 0.45; transform: translate(-8px, -28px) scale(1.7); }
+      100% { opacity: 0; transform: translate(10px, -58px) scale(2.6); }
+    }
+
+    .wick {
+      width: 3px;
+      height: 9px;
+      background: #3c3029;
+      border-radius: 2px;
+    }
+
+    .candle-body {
+      width: 24px;
+      height: 54px;
+      border-radius: 6px 6px 3px 3px;
+      background: repeating-linear-gradient(
+        -25deg,
+        #fffaf2,
+        #fffaf2 6px,
+        #e5c38b 6px,
+        #e5c38b 12px
+      );
+      border: 1px solid #cfa564;
+      box-shadow: inset -3px 0 6px rgba(112, 43, 45, 0.12);
+      display: grid;
+      place-items: center;
+      font: 700 11px Arial, sans-serif;
+      color: var(--wine);
+    }
+
+    /* Artisanal Two-Tier Cake Illustration */
+    .cake-top-tier {
+      width: 132px;
+      height: 44px;
+      background: linear-gradient(180deg, #fffdf9 0%, #f5e5cf 100%);
+      border: 1px solid #dec39b;
+      border-radius: 14px 14px 6px 6px;
+      position: relative;
+      z-index: 2;
+      box-shadow: 0 4px 10px rgba(86, 60, 32, 0.08);
+    }
+
+    .cake-top-tier::after {
+      content: "✨ 23 ✨";
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      font: 600 12px Arial, sans-serif;
+      color: var(--wine);
+      letter-spacing: 0.08em;
+    }
+
+    .cake-bottom-tier {
+      width: 184px;
+      height: 54px;
+      background: linear-gradient(180deg, #8b383b 0%, #702b2d 100%);
+      border: 1px solid #5c2124;
+      border-radius: 12px 12px 10px 10px;
+      margin-top: -3px;
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      padding: 0 18px;
+    }
+
+    .cake-pearl {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #f5dfb9;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+    }
+
+    .cake-plate {
+      width: 224px;
+      height: 12px;
+      background: linear-gradient(180deg, #e7d4b5 0%, #cbb086 100%);
+      border-radius: 99px;
+      margin-top: -1px;
+      box-shadow: 0 8px 18px rgba(60, 48, 41, 0.14);
+    }
+
+    .wish-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      margin-top: 18px;
+    }
+
+    .mic-status {
+      font: 12.5px Arial, sans-serif;
+      color: var(--muted);
+      margin-top: 10px;
+      min-height: 20px;
+    }
+
+    .wish-revealed {
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transform: translateY(10px);
+      transition: all 0.7s ease;
+      margin-top: 0;
+    }
+
+    .wish-revealed.show {
+      max-height: 320px;
+      opacity: 1;
+      transform: translateY(0);
+      margin-top: 24px;
+      padding: 20px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #fbf3e6, #f4e4cc);
+      border: 1px solid #dfc59c;
+    }
+
+    .wish-revealed h3 {
+      margin: 0 0 8px;
+      color: var(--wine);
+      font-weight: 500;
+      font-size: 22px;
+    }
+
+    .wish-revealed p {
+      margin: 0 0 12px;
+      color: #534237;
+      font-size: 16.5px;
+    }
+
+    /* Confetti Layer */
+    .confetti-burst {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 100;
+      overflow: hidden;
+    }
+
+    .confetti-piece {
+      position: absolute;
+      font-size: 20px;
+      animation: confettiFall 2.8s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+    }
+
+    @keyframes confettiFall {
+      0% {
+        opacity: 1;
+        transform: translate(0, 0) rotate(0deg) scale(0.7);
+      }
+      100% {
+        opacity: 0;
+        transform: translate(var(--dx), var(--dy)) rotate(360deg) scale(1.2);
+      }
+    }
+
+    /* Acrostic Grid */
+    .acrostic {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .letter {
+      background: #f5ead9;
+      border: 1px solid #ead8bd;
+      border-radius: 14px;
+      padding: 16px 12px;
+      text-align: center;
+      transition: transform 0.25s ease;
+    }
+
+    .letter:hover {
+      transform: translateY(-3px);
+    }
+
+    .letter b {
+      display: block;
+      color: var(--wine);
+      font-size: 28px;
+      font-weight: 500;
+    }
+
+    .letter strong {
+      display: block;
+      color: #6c4937;
+      font-size: 15px;
+      margin: 2px 0;
+    }
+
+    .letter span {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Architect Section */
+    .arch {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .arch-art {
+      min-height: 260px;
+      border: 1px solid #d8c39d;
+      border-radius: 18px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, #f9f1e4, #ead9bd);
+      position: relative;
+      overflow: hidden;
+      padding: 18px;
+    }
+
+    .arch-art svg {
+      width: 86%;
+      max-width: 330px;
+    }
+
+    .arch-copy h2 {
+      font-size: clamp(27px, 4.8vw, 40px);
+      font-weight: 500;
+      color: var(--wine);
+      line-height: 1.2;
+      margin: 8px 0 14px;
+    }
+
+    .arch-copy p {
+      color: #65544a;
+      margin: 0 0 14px;
+    }
+
+    /* Closing Section */
+    .closing {
+      text-align: center;
+      background: linear-gradient(180deg, #f0e3d0, #e6d3b8);
+      padding: 88px 20px;
+      position: relative;
+    }
+
+    .closing h2 {
+      font-size: clamp(34px, 7.2vw, 60px);
+      font-weight: 500;
+      color: var(--wine);
+      margin: 10px 0;
+    }
+
+    .signature {
+      font-style: italic;
+      color: #735a47;
+      margin-top: 24px;
+      font-size: 19px;
+    }
+
+    .foot {
+      text-align: center;
+      font: 11px Arial, sans-serif;
+      color: #8b7969;
+      padding: 22px;
+      background: #e6d3b8;
+    }
+
+    /* Scroll Fade Animations */
+    .fade {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    .fade.visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 680px) {
+      section {
+        padding: 58px 0;
+      }
+
+      .acrostic {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .arch {
+        grid-template-columns: 1fr;
+      }
+
+      .hero:before {
+        width: 220px;
+        height: 220px;
+      }
+
+      .hero:after {
+        width: 290px;
+        height: 290px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        scroll-behavior: auto !important;
+        transition: none !important;
+        animation: none !important;
+      }
+
+      .fade {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Soft Instrumental Background Music Toggle -->
+  <button class="music" id="musicBtn" aria-label="Toggle soft instrumental music">♫ Play gentle music</button>
+
+  <!-- Confetti Container -->
+  <div class="confetti-burst" id="confettiLayer" aria-hidden="true"></div>
+
+  <!-- Hero Section with Ethereal Kolhapur Mahalaxmi Watermark Contour -->
+  <header class="hero">
+    <!-- Subtle Sacred Watermark Line-Art Illustration -->
+    <div class="mahalaxmi-watermark" aria-hidden="true">
+      <svg viewBox="0 0 420 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Sheshnag Canopy Outline -->
+        <path d="M145 96 C140 60, 165 34, 210 30 C255 34, 280 60, 275 96" stroke="#702b2d" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M162 94 C160 66, 178 46, 210 43 C242 46, 260 66, 258 94" stroke="#bd9657" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M182 92 C182 72, 194 58, 210 56 C226 58, 238 72, 238 92" stroke="#702b2d" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M210 30 L210 66 M186 36 L192 70 M234 36 L228 70 M165 50 L176 80 M255 50 L244 80" stroke="#bd9657" stroke-width="1.4" stroke-linecap="round"/>
+
+        <!-- Traditional Kolhapur Kirita Mukut (Crown) Contours -->
+        <path d="M132 182 L148 118 C175 102, 245 102, 272 118 L288 182" stroke="#702b2d" stroke-width="2.2" stroke-linejoin="round"/>
+        <path d="M140 156 C180 144, 240 144, 280 156" stroke="#bd9657" stroke-width="1.8"/>
+        <path d="M126 184 C175 170, 245 170, 294 184" stroke="#702b2d" stroke-width="2.4" stroke-linecap="round"/>
+        <ellipse cx="210" cy="134" rx="10" ry="15" stroke="#702b2d" stroke-width="1.8"/>
+
+        <!-- Sacred Prabhamandal (Halo) & Floral Garland Contours -->
+        <path d="M118 190 C90 245, 92 330, 122 395" stroke="#bd9657" stroke-width="2" stroke-dasharray="6 6" stroke-linecap="round"/>
+        <path d="M302 190 C330 245, 328 330, 298 395" stroke="#bd9657" stroke-width="2" stroke-dasharray="6 6" stroke-linecap="round"/>
+
+        <!-- Divine Face Contour -->
+        <path d="M136 192 C134 252, 146 312, 184 344 C198 355, 222 355, 236 344 C274 312, 286 252, 284 192" stroke="#702b2d" stroke-width="2.3" stroke-linecap="round"/>
+
+        <!-- Traditional Ear Ornaments (Karnaphool / Makara Kundala) -->
+        <path d="M134 236 C114 234, 108 264, 124 282 C131 289, 138 286, 140 278" stroke="#702b2d" stroke-width="1.9" stroke-linecap="round"/>
+        <path d="M286 236 C306 234, 312 264, 296 282 C289 289, 282 286, 280 278" stroke="#702b2d" stroke-width="1.9" stroke-linecap="round"/>
+
+        <!-- Traditional Kolhapur Malvat / Kumkum Tilak & Chandrakor -->
+        <path d="M164 196 Q210 186 256 196 Q246 218 210 218 Q174 218 164 196 Z" stroke="#bd9657" stroke-width="1.6"/>
+        <circle cx="210" cy="203" r="6.5" stroke="#702b2d" stroke-width="2"/>
+        <path d="M197 211 C201 221, 219 221, 223 211" stroke="#702b2d" stroke-width="2" stroke-linecap="round"/>
+
+        <!-- Graceful Eyebrows & Serene Lotus Eyes -->
+        <path d="M154 234 Q176 222 197 233" stroke="#702b2d" stroke-width="2" stroke-linecap="round"/>
+        <path d="M223 233 Q244 222 266 234" stroke="#702b2d" stroke-width="2" stroke-linecap="round"/>
+        <path d="M158 248 Q177 237 195 248 Q177 257 158 248 Z" stroke="#702b2d" stroke-width="1.9"/>
+        <circle cx="177" cy="248" r="4.5" stroke="#702b2d" stroke-width="1.6"/>
+        <path d="M225 248 Q243 237 262 248 Q243 257 225 248 Z" stroke="#702b2d" stroke-width="1.9"/>
+        <circle cx="243" cy="248" r="4.5" stroke="#702b2d" stroke-width="1.6"/>
+
+        <!-- Nose & Traditional Maharashtrian Nath (Nose Ring) -->
+        <path d="M210 244 L205 282 C207 286, 213 286, 216 282" stroke="#702b2d" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M215 278 C232 276, 236 296, 220 298 C210 299, 206 291, 211 285" stroke="#bd9657" stroke-width="2" stroke-linecap="round"/>
+
+        <!-- Serene Compassionate Smile -->
+        <path d="M188 312 Q210 306 232 312" stroke="#702b2d" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M191 313 Q210 325 229 313" stroke="#702b2d" stroke-width="1.8" stroke-linecap="round"/>
+
+        <!-- Neck & Temple Jewelry Contours -->
+        <path d="M182 346 L178 386 M238 346 L242 386" stroke="#702b2d" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M162 388 C185 408, 235 408, 258 388" stroke="#bd9657" stroke-width="2" stroke-linecap="round"/>
+        <path d="M144 406 C180 438, 240 438, 276 406" stroke="#702b2d" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M126 426 C175 470, 245 470, 294 426" stroke="#bd9657" stroke-width="1.6" stroke-dasharray="4 4" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <!-- Subtle Floating Star & Angel Emojis -->
+    <div class="celestial-floats" aria-hidden="true">
+      <span class="float-emoji">✨</span>
+      <span class="float-emoji">👼</span>
+      <span class="float-emoji">🌟</span>
+      <span class="float-emoji">🤍</span>
+      <span class="float-emoji">✨</span>
+      <span class="float-emoji">🌟</span>
+    </div>
+
+    <div class="hero-inner">
+      <div class="age-pill">✨ Celebrating Tejaswini at 23 👼</div>
+      <h1>HAPPY BIRTHDAY MAHALAXMI</h1>
+      <div class="rule"></div>
+      <p class="sub">Some people carry a quiet radiance that makes the world feel warmer, softer, and infinitely more beautiful simply by being in it. 🌟</p>
+      <button class="btn" onclick="document.getElementById('wish').scrollIntoView({behavior:'smooth'})">Read your birthday note ↓</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Warm Birthday Note Section -->
+    <section id="wish">
+      <div class="wrap fade">
+        <div class="section-head">
+          <div class="eyebrow">With warm affection · Chapter 23 ✨</div>
+          <h2>Happy 23rd Birthday, Tejaswini</h2>
+          <div class="rule"></div>
+        </div>
+        <div class="card message">
+          <p>Twenty-three looks so graceful on you. You don’t just design structures — you shape spaces that hold life, warmth, and quiet meaning. I hope the world gives back to you the exact same harmony, beauty, and care that you pour into everything you touch.</p>
+          <p>May this 23rd year bring you inspiring ideas, doors that open effortlessly to recognise your talent, kind souls who cherish your heart, and little everyday moments of joy that linger long after they pass.</p>
+          <p>Keep creating, keep shining with your own gentle light, and keep seeing beauty and possibility where others see only blank spaces. 🤍</p>
+          <p><strong>Wishing you a deeply blessed 23rd birthday and an extraordinary year ahead. 🌟</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive 23rd Birthday Candle-Blowing Wish Section -->
+    <section id="candle-wish">
+      <div class="wrap fade">
+        <div class="section-head">
+          <div class="eyebrow">Close your eyes &amp; believe 👼✨</div>
+          <h2>Make a 23rd Birthday Wish</h2>
+          <p class="lead">Think of something your heart truly hopes for in your 23rd year, then blow out the candle below.</p>
+        </div>
+
+        <div class="card wish-stage">
+          <div class="cake-scene" aria-label="23rd Birthday Cake with glowing candle">
+            <div class="candle-assembly">
+              <div class="flame-wrapper">
+                <div class="flame" id="candleFlame"></div>
+                <div class="smoke" id="smokeOne"></div>
+                <div class="smoke" id="smokeTwo"></div>
+              </div>
+              <div class="wick"></div>
+              <div class="candle-body">23</div>
+            </div>
+            <div class="cake-top-tier"></div>
+            <div class="cake-bottom-tier">
+              <span class="cake-pearl"></span>
+              <span class="cake-pearl"></span>
+              <span class="cake-pearl"></span>
+              <span class="cake-pearl"></span>
+              <span class="cake-pearl"></span>
+            </div>
+            <div class="cake-plate"></div>
+          </div>
+
+          <div class="wish-controls">
+            <button class="btn" id="blowBtn">Make a Wish &amp; Blow the Candle 🕯️</button>
+            <button class="btn-outline" id="micBlowBtn">🎙️ Blow using Microphone</button>
+          </div>
+          <div class="mic-status" id="micStatus">Tap the button above, or enable your mic and gently blow toward your screen ✨</div>
+
+          <div class="wish-revealed" id="wishRevealed" role="status">
+            <h3>✨ Your 23rd Wish Has Been Sent to the Stars 👼</h3>
+            <p>May every silent prayer in your heart find its way to you this year, Tejaswini. May happiness, good health, creative fulfillment, and divine grace always surround you like a blessing.</p>
+            <button class="btn-outline" id="relightBtn">Relight Candle 🕯️</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marathi Acrostic Section -->
+    <section>
+      <div class="wrap fade">
+        <div class="section-head">
+          <div class="eyebrow">A name with its own light 🌟</div>
+          <h2>तेजस्विनी</h2>
+          <p class="lead">तुझ्या नावातच तेज आहे — आणि तुझ्या स्वभावात सौंदर्य, शांतता आणि सकारात्मकतेची एक वेगळीच झलक.</p>
+        </div>
+        <div class="acrostic">
+          <div class="letter"><b>T</b><strong>तेज</strong><span>प्रकाश आणि ऊर्जा</span></div>
+          <div class="letter"><b>E</b><strong>एलिगन्स</strong><span>सहज सुंदरता</span></div>
+          <div class="letter"><b>J</b><strong>ज्योती</strong><span>आशेचा प्रकाश</span></div>
+          <div class="letter"><b>A</b><strong>आनंद</strong><span>मनाला प्रसन्न करणारी</span></div>
+          <div class="letter"><b>S</b><strong>समृद्धी</strong><span>मनाची श्रीमंती</span></div>
+          <div class="letter"><b>W</b><strong>वंदनीय</strong><span>आदर जागवणारी</span></div>
+          <div class="letter"><b>I</b><strong>ईश्वरी शक्ती</strong><span>आतली ताकद</span></div>
+          <div class="letter"><b>N</b><strong>निर्मळ</strong><span>स्वच्छ मन</span></div>
+          <div class="letter"><b>I</b><strong>प्रेरणा</strong><span>चांगुलपणाची उमेद</span></div>
+        </div>
+        <p class="lead" style="margin-top:24px;font-size:15px;font-style:italic">तुझ्या २३ व्या वाढदिवसानिमित्त आयुष्यात नेहमी आनंद, समाधान आणि सुंदर संधी नांदो. ✨</p>
+      </div>
+    </section>
+
+    <!-- For the Architect Section -->
+    <section>
+      <div class="wrap arch fade">
+        <div class="arch-art" aria-label="Decorative architectural line drawing">
+          <svg viewBox="0 0 360 260" fill="none" stroke="#9b7948" stroke-width="1.5">
+            <path d="M30 225H330M55 225V105L180 35L305 105V225M85 225V119L180 65L275 119V225"/>
+            <path d="M130 225V155Q180 95 230 155V225M145 225V160Q180 120 215 160V225"/>
+            <path d="M40 105H320M180 35V10M30 235H330"/>
+            <path d="M70 105V225M290 105V225M105 225V130M255 225V130" opacity=".65"/>
+            <circle cx="180" cy="35" r="5" fill="#bd9657" stroke="none"/>
+          </svg>
+        </div>
+        <div class="arch-copy">
+          <div class="eyebrow">For the architect ✨</div>
+          <h2>You create more than spaces.</h2>
+          <p>You bring quiet ideas to life, turn imagination into graceful form, and give ordinary corners a sense of warmth and purpose.</p>
+          <p>As you step into 23, may every plan you draw lead to something wonderful — and may life surprise you with beautiful possibilities far beyond the blueprint. 🌟</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing Section -->
+    <section class="closing fade">
+      <div class="eyebrow">One last blessing at 23 👼</div>
+      <h2>May life always be kind to you.</h2>
+      <div class="rule"></div>
+      <p class="message">May you always have the courage to dream boldly, the patience to build with grace, and the happiness of watching your efforts bloom into something truly radiant.</p>
+      <p class="signature">Happy 23rd Birthday, Tejaswini. ✨🤍</p>
+    </section>
+  </main>
+
+  <footer class="foot">Made with warm wishes for your 23rd birthday · Have a blessed year ahead ✨</footer>
+
+  <script>
+    /* =========================================================================
+       1. SOFT INSTRUMENTAL BACKGROUND MUSIC (Web Audio API)
+       ========================================================================= */
+    let audioCtx = null;
+    let masterGain = null;
+    let isPlaying = false;
+    let musicTimer = null;
+    const musicBtn = document.getElementById('musicBtn');
+
+    function playSoftTone(freq, startTime, duration, volume, type = 'sine') {
+      if (!audioCtx || !masterGain) return;
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = type;
+      osc.frequency.value = freq;
+
+      gain.gain.setValueAtTime(0.0001, startTime);
+      gain.gain.linearRampToValueAtTime(volume, startTime + 0.9);
+      gain.gain.exponentialRampToValueAtTime(0.0001, startTime + duration);
+
+      osc.connect(gain);
+      gain.connect(masterGain);
+
+      osc.start(startTime);
+      osc.stop(startTime + duration + 0.1);
+    }
+
+    function scheduleAmbientPhrase() {
+      if (!isPlaying || !audioCtx) return;
+      const now = audioCtx.currentTime;
+      // Gentle, warm major-7th & pentatonic arpeggio
+      const warmChords = [261.63, 329.63, 392.00, 493.88];
+      const upperMelody = [523.25, 440.00, 392.00, 329.63];
+
+      warmChords.forEach((freq, idx) => {
+        playSoftTone(freq, now + idx * 0.6, 5.4, 0.022, 'sine');
+      });
+
+      upperMelody.forEach((freq, idx) => {
+        playSoftTone(freq, now + 2.1 + idx * 0.9, 4.2, 0.013, 'triangle');
+      });
+
+      musicTimer = setTimeout(scheduleAmbientPhrase, 6800);
+    }
+
+    musicBtn.addEventListener('click', async () => {
+      try {
+        if (!isPlaying) {
+          const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+          audioCtx = audioCtx || new AudioContextClass();
+          await audioCtx.resume();
+
+          masterGain = audioCtx.createGain();
+          masterGain.gain.setValueAtTime(0.6, audioCtx.currentTime);
+          masterGain.connect(audioCtx.destination);
+
+          isPlaying = true;
+          scheduleAmbientPhrase();
+          musicBtn.textContent = '♫ Pause music';
+        } else {
+          isPlaying = false;
+          clearTimeout(musicTimer);
+          if (masterGain && audioCtx) {
+            masterGain.gain.setTargetAtTime(0.0001, audioCtx.currentTime, 0.2);
+          }
+          musicBtn.textContent = '♫ Play gentle music';
+        }
+      } catch (err) {
+        musicBtn.textContent = '♫ Tap again to play';
+      }
+    });
+
+    /* =========================================================================
+       2. INTERACTIVE 23RD BIRTHDAY CANDLE (Click + Optional Microphone Blow)
+       ========================================================================= */
+    const candleFlame = document.getElementById('candleFlame');
+    const smokeOne = document.getElementById('smokeOne');
+    const smokeTwo = document.getElementById('smokeTwo');
+    const blowBtn = document.getElementById('blowBtn');
+    const micBlowBtn = document.getElementById('micBlowBtn');
+    const micStatus = document.getElementById('micStatus');
+    const wishRevealed = document.getElementById('wishRevealed');
+    const relightBtn = document.getElementById('relightBtn');
+    const confettiLayer = document.getElementById('confettiLayer');
+
+    let isCandleLit = true;
+    let micStream = null;
+    let micMonitorId = null;
+
+    function launchCelestialConfetti() {
+      const symbols = ['✨', '🌟', '👼', '🤍', '🕯️', '⭐'];
+      const count = 34;
+
+      for (let i = 0; i < count; i++) {
+        const piece = document.createElement('span');
+        piece.className = 'confetti-piece';
+        piece.textContent = symbols[i % symbols.length];
+
+        const startX = window.innerWidth * (0.2 + Math.random() * 0.6);
+        const startY = window.innerHeight * 0.45;
+        const dx = (Math.random() - 0.5) * 420 + 'px';
+        const dy = (-120 - Math.random() * 260) + 'px';
+
+        piece.style.left = startX + 'px';
+        piece.style.top = startY + 'px';
+        piece.style.setProperty('--dx', dx);
+        piece.style.setProperty('--dy', dy);
+        piece.style.animationDelay = (Math.random() * 0.25) + 's';
+
+        confettiLayer.appendChild(piece);
+        setTimeout(() => piece.remove(), 3100);
+      }
+    }
+
+    function playCelebrationChime() {
+      try {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        const ctx = audioCtx || new AudioContextClass();
+        if (ctx.state === 'suspended') ctx.resume();
+
+        const notes = [523.25, 659.25, 783.99, 1046.50];
+        notes.forEach((freq, i) => {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.value = freq;
+          const t = ctx.currentTime + i * 0.12;
+          gain.gain.setValueAtTime(0.001, t);
+          gain.gain.linearRampToValueAtTime(0.05, t + 0.05);
+          gain.gain.exponentialRampToValueAtTime(0.0001, t + 1.4);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(t);
+          osc.stop(t + 1.5);
+        });
+      } catch (e) {
+        // Silent fallback if audio is blocked
+      }
+    }
+
+    function stopMicrophone() {
+      if (micMonitorId) {
+        cancelAnimationFrame(micMonitorId);
+        micMonitorId = null;
+      }
+      if (micStream) {
+        micStream.getTracks().forEach(track => track.stop());
+        micStream = null;
+      }
+    }
+
+    function extinguishCandle() {
+      if (!isCandleLit) return;
+      isCandleLit = false;
+
+      candleFlame.classList.add('extinguished');
+      smokeOne.classList.remove('puff');
+      smokeTwo.classList.remove('puff-2');
+      void smokeOne.offsetWidth; // Force reflow for repeat animations
+      smokeOne.classList.add('puff');
+      smokeTwo.classList.add('puff-2');
+
+      blowBtn.textContent = 'Wish Made ✨';
+      micStatus.textContent = 'Happy 23rd Birthday, Tejaswini! 🌟';
+      wishRevealed.classList.add('show');
+
+      stopMicrophone();
+      launchCelestialConfetti();
+      playCelebrationChime();
+    }
+
+    function relightCandle() {
+      isCandleLit = true;
+      candleFlame.classList.remove('extinguished');
+      smokeOne.classList.remove('puff');
+      smokeTwo.classList.remove('puff-2');
+      wishRevealed.classList.remove('show');
+      blowBtn.textContent = 'Make a Wish & Blow the Candle 🕯️';
+      micStatus.textContent = 'Candle relit! Make another wish whenever you like ✨';
+    }
+
+    blowBtn.addEventListener('click', extinguishCandle);
+    relightBtn.addEventListener('click', relightCandle);
+
+    micBlowBtn.addEventListener('click', async () => {
+      if (!isCandleLit) {
+        relightCandle();
+      }
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+        micStatus.textContent = 'Microphone not supported on this browser — tap "Make a Wish & Blow the Candle" instead ✨';
+        return;
+      }
+
+      try {
+        micStatus.textContent = 'Listening... gently blow into your microphone to blow out the candle 🌬️🕯️';
+        micStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        const micCtx = new AudioContextClass();
+        const source = micCtx.createMediaStreamSource(micStream);
+        const analyser = micCtx.createAnalyser();
+        analyser.fftSize = 256;
+        source.connect(analyser);
+
+        const dataArray = new Uint8Array(analyser.frequencyBinCount);
+
+        function detectBlow() {
+          if (!isCandleLit || !micStream) return;
+          analyser.getByteFrequencyData(dataArray);
+          let sum = 0;
+          for (let i = 0; i < dataArray.length; i++) {
+            sum += dataArray[i];
+          }
+          const averageVolume = sum / dataArray.length;
+
+          // Threshold tuned for gentle blowing breath
+          if (averageVolume > 42) {
+            micCtx.close();
+            extinguishCandle();
+            return;
+          }
+          micMonitorId = requestAnimationFrame(detectBlow);
+        }
+
+        detectBlow();
+      } catch (err) {
+        micStatus.textContent = 'Mic permission unavailable — simply tap "Make a Wish & Blow the Candle" ✨';
+      }
+    });
+
+    /* =========================================================================
+       3. SCROLL REVEAL ANIMATION
+       ========================================================================= */
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+
+    document.querySelectorAll('.fade').forEach((el) => observer.observe(el));
+  </script>
+</body>
+</html>
